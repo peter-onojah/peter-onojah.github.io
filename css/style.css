@@ -450,6 +450,108 @@ nav {
     transform: translateY(-2px);
 }
 
+/* Experience Section */
+#experience {
+    background: linear-gradient(135deg, var(--white) 0%, var(--skyblue-light) 100%);
+}
+
+.experience-content {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.experience-card {
+    display: flex;
+    gap: 30px;
+    background: var(--white);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(30, 58, 138, 0.1);
+    border: 1px solid var(--skyblue-light);
+    transition: all 0.3s ease;
+}
+
+.experience-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(30, 58, 138, 0.2);
+}
+
+.experience-icon {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, var(--skyblue), var(--navy-light));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.experience-icon i {
+    font-size: 2rem;
+    color: var(--white);
+}
+
+.experience-details {
+    flex: 1;
+}
+
+.experience-details h3 {
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+    color: var(--navy);
+}
+
+.experience-details .company {
+    font-weight: 600;
+    color: var(--navy-light);
+    margin-bottom: 5px;
+}
+
+.experience-details .company a {
+    color: var(--navy-light);
+    text-decoration: none;
+}
+
+.experience-details .company a:hover {
+    text-decoration: underline;
+    color: var(--navy);
+}
+
+.experience-details .duration {
+    color: var(--gray);
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+}
+
+.experience-list {
+    list-style: none;
+    margin: 0 0 25px 0;
+    padding: 0;
+}
+
+.experience-list li {
+    position: relative;
+    padding-left: 25px;
+    margin-bottom: 12px;
+    color: var(--gray-dark);
+    line-height: 1.6;
+}
+
+.experience-list li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 10px;
+    width: 8px;
+    height: 8px;
+    background: linear-gradient(135deg, var(--skyblue), var(--navy-light));
+    border-radius: 50%;
+}
+
 /* Education Section */
 #education {
     background: linear-gradient(135deg, var(--skyblue-light) 0%, var(--white) 100%);
@@ -457,7 +559,10 @@ nav {
 
 .education-content {
     display: flex;
-    justify-content: center;
+    flex-direction: column;
+    gap: 30px;
+    max-width: 600px;
+    margin: 0 auto;
 }
 
 .education-card {
@@ -471,6 +576,12 @@ nav {
     max-width: 600px;
     width: 100%;
     gap: 30px;
+    transition: all 0.3s ease;
+}
+
+.education-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(30, 58, 138, 0.2);
 }
 
 .education-icon {
@@ -659,10 +770,15 @@ footer {
         gap: 40px;
     }
     
-    .education-card {
+    .education-card,
+    .experience-card {
         flex-direction: column;
         text-align: center;
         gap: 20px;
+    }
+
+    .experience-list {
+        text-align: left;
     }
 }
 
@@ -738,7 +854,9 @@ footer {
     
     .service-card,
     .skill-category,
-    .contact-form {
+    .contact-form,
+    .experience-card,
+    .education-card {
         padding: 20px;
     }
     
